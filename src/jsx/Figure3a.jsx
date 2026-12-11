@@ -86,7 +86,7 @@ function Figure3a() {
         enabled: false
       },
       exporting: {
-        enabled: true,
+        enabled: false,
         buttons: {
           contextButton: {
             menuItems: ['viewFullscreen', 'separator', 'downloadPNG', 'downloadPDF', 'separator', 'downloadCSV'],
